@@ -1,0 +1,20 @@
+2026-07-21 09:37:12 | INFO     | trading_bot | === Demo run: generating sample logs (mocked HTTP layer) ===
+2026-07-21 09:37:12 | INFO     | trading_bot | Order request | Order Request Summary | ---------------------- | Symbol   : BTCUSDT | Side     : BUY | Type     : MARKET | Quantity : 0.01
+2026-07-21 09:37:12 | INFO     | trading_bot | Placing BUY MARKET order | symbol=BTCUSDT qty=0.01 price=N/A stopPrice=N/A
+2026-07-21 09:37:12 | DEBUG    | trading_bot | API REQUEST | POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1784626632582, 'recvWindow': 5000, 'signature': '***REDACTED***'}
+2026-07-21 09:37:12 | DEBUG    | trading_bot | API RESPONSE | status=200 | body={'orderId': 5011235123, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'side': 'BUY', 'type': 'MARKET', 'executedQty': '0.010', 'avgPrice': '62345.10', 'cumQuote': '623.4510'}
+2026-07-21 09:37:12 | INFO     | trading_bot | Order response | Order Response Details | ----------------------- | Order ID     : 5011235123 | Status       : FILLED | Executed Qty : 0.010 | Avg Price    : 62345.10
+2026-07-21 09:37:12 | INFO     | trading_bot | SUCCESS: BUY MARKET order for 0.01 BTCUSDT placed.
+2026-07-21 09:37:12 | INFO     | trading_bot | Order request | Order Request Summary | ---------------------- | Symbol   : BTCUSDT | Side     : SELL | Type     : LIMIT | Quantity : 0.01 | Price    : 68000.0
+2026-07-21 09:37:12 | INFO     | trading_bot | Placing SELL LIMIT order | symbol=BTCUSDT qty=0.01 price=68000.0 stopPrice=N/A
+2026-07-21 09:37:12 | DEBUG    | trading_bot | API REQUEST | POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 68000.0, 'timeInForce': 'GTC', 'timestamp': 1784626632583, 'recvWindow': 5000, 'signature': '***REDACTED***'}
+2026-07-21 09:37:12 | DEBUG    | trading_bot | API RESPONSE | status=200 | body={'orderId': 5011235987, 'symbol': 'BTCUSDT', 'status': 'NEW', 'side': 'SELL', 'type': 'LIMIT', 'price': '68000.00', 'executedQty': '0.000', 'avgPrice': '0.00', 'timeInForce': 'GTC'}
+2026-07-21 09:37:12 | INFO     | trading_bot | Order response | Order Response Details | ----------------------- | Order ID     : 5011235987 | Status       : NEW | Executed Qty : 0.000 | Avg Price    : 0.00
+2026-07-21 09:37:12 | INFO     | trading_bot | SUCCESS: SELL LIMIT order for 0.01 BTCUSDT placed.
+2026-07-21 09:37:12 | INFO     | trading_bot | Order request | Order Request Summary | ---------------------- | Symbol   : ETHUSDT | Side     : BUY | Type     : LIMIT | Quantity : 1000.0 | Price    : 3000.0
+2026-07-21 09:37:12 | INFO     | trading_bot | Placing BUY LIMIT order | symbol=ETHUSDT qty=1000.0 price=3000.0 stopPrice=N/A
+2026-07-21 09:37:12 | DEBUG    | trading_bot | API REQUEST | POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'ETHUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 1000.0, 'price': 3000.0, 'timeInForce': 'GTC', 'timestamp': 1784626632584, 'recvWindow': 5000, 'signature': '***REDACTED***'}
+2026-07-21 09:37:12 | DEBUG    | trading_bot | API RESPONSE | status=400 | body={'code': -2019, 'msg': 'Margin is insufficient.'}
+2026-07-21 09:37:12 | ERROR    | trading_bot | Binance API error | status=400 | code=-2019 | msg=Margin is insufficient.
+2026-07-21 09:37:12 | ERROR    | trading_bot | FAILED: Binance rejected the order -> Margin is insufficient.
+2026-07-21 09:37:12 | INFO     | trading_bot | === Demo run complete ===
